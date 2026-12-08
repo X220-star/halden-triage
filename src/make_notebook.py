@@ -1,0 +1,16 @@
+import nbformat as nbf
+nb = nbf.v4.new_notebook(); c = []
+def md(s): c.append(nbf.v4.new_markdown_cell(s))
+def code(s): c.append(nbf.v4.new_code_cell(s))
+md("# Halden Credit: Complaint Desk Triage\nConfig lives in `src/config.py` (provider, model, limits, seed, learner ID). Fill the TODOs there first.")
+code("import sys, os; sys.path.insert(0, 'src')\nfrom dotenv import load_dotenv; load_dotenv()\nimport pandas as pd, numpy as np\nimport config, llm_utils, tracking\nfrom config import *\ntracking.init()\nprint(PROVIDER, MODELS[PROVIDER], 'calls used:', llm_utils.calls_used())")
+md("## C1 Audit + split\nTODO: desk shares; majority-desk accuracy; median & p99 length; share containing `XXXX`; narratives sharing first 60 chars with another; stratified 80/20 split with SEED. Save the audit table to `results/audit.csv`.")
+code("df = pd.read_csv('data/halden_sample.csv')\n# TODO")
+md("## C2 Classical router (TF-IDF + LogReg)\nTODO: fit on train only; score on held-out; log params, accuracy, macro-F1, confusion matrix to MLflow.")
+code("# TODO")
+md("## C3 LLM router on eval-40\nRun once: `python src/make_eval40.py data/eval_pool.csv <ID> results/eval40.csv`\nTODO: prompt (role, task, context, format); document the mapping rule; count unparseable; log prompt + 40 answers + accuracy.")
+code("# e = pd.read_csv('results/eval40.csv')\n# llm_utils.llm_call(prompt)  # every call is counted")
+md("## C4 Comparison table\nTODO: both routers on the same eval-40: accuracy, macro-F1, misroutes per 1,000. Then ONE business observation (a consequence for the re-route queue).")
+code("# TODO")
+md("## B1-B3, A1-A3, Bonus\nAdd sections as you reach them. One change per MLflow run in B1.")
+nb["cells"] = c; nbf.write(nb, "halden_triage.ipynb")

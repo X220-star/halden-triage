@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+mlflow
+requests
+nbformat
+jupyter
+python-dotenv
+python-docx

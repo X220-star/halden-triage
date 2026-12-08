@@ -1,0 +1,7 @@
+metric,value
+majority_desk,Credit reporting
+majority_desk_accuracy,0.6043
+median_narrative_len,790.0
+p99_narrative_len,4826.019999999997
+xxxx_mask_share,0.8495
+dup_first60_char_rows,5174
