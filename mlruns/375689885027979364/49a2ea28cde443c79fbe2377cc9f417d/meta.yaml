@@ -1,0 +1,15 @@
+artifact_uri: file:C:/Users/D/Documents/Certifications/IIT - Roorkee/Assignments/Mini
+  Project 2/halden-triage-v2/halden-triage/mlruns/375689885027979364/49a2ea28cde443c79fbe2377cc9f417d/artifacts
+end_time: 1796743371457
+entry_point_name: ''
+experiment_id: '375689885027979364'
+lifecycle_stage: active
+run_id: 49a2ea28cde443c79fbe2377cc9f417d
+run_name: C2_baseline_tfidf_lr
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796743371405
+status: 3
+tags: []
+user_id: D
