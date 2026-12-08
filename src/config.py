@@ -6,11 +6,11 @@ MODELS = {
     "openrouter": "TODO-model-id:free",    # TODO: must end in :free
 }
 # TODO Day 1: write the daily request number shown on each provider's limits screen
-DAILY_LIMITS = {"gemini": None, "groq": None, "openrouter": 50}
+DAILY_LIMITS = {"gemini": 250, "groq": None, "openrouter": 50}
 CALL_BUDGET = 42          # Tier C ~42 (cap 50), Tier B ~82 (cap 100), Tier A ~140 (cap 150)
 HARD_CAP = 50
 SEED = 42                 # your fixed seed for splits
-LEARNER_ID = "TODO-your-learner-id"
+LEARNER_ID = "donaldferns04@gmail.com"
 DESKS = ["Credit reporting", "Debt collection", "Cards", "Bank and transfers",
          "Mortgage", "Student loan", "Vehicle loan", "Other lending"]
 
