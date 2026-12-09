@@ -15,3 +15,9 @@
 
 * **Recommended routing posture:** Use the LLM router (`gemini-flash-lite-latest`) with the refined desk definitions and payment-channel tie-break rules for higher macro-level desk balance (`0.694` Macro-F1 vs. `0.579`), while keeping a `300.0 per 1,000` misroute rate in mind by routing low-confidence or high-overlap cases (such as payment-app disputes, card/transfer overlaps, and collection-vs-bureau disputes) for human review.
 * **Next steps:** Commit `README.md` and `memo.md` to complete Task C6, then proceed into Tier B (`B1-B3`) under explicit call-budget control.
+
+## Tier B4 — Deployment Recommendation
+
+- **Recommended Router:** Recommend the classical **TF-IDF + LogisticRegression** router as the primary production router (paired with targeted escalation/review for low-confidence or high-risk complaints). It has zero marginal cost per complaint, is not bottlenecked by free-tier daily API request caps during volume spikes, and avoids direct prompt-injection or manipulative instructions embedded inside complaint narratives.
+- **Reversing Number & Threshold:** I would switch primary routing to the LLM router if the LLM router's **macro-F1** on a larger held-out test set exceeds the classical router's **macro-F1 by more than +0.05**, or if the classical router's **macro-F1** drops **below 0.55** on newer complaint data.
+- **Who Is Hurt When It Fails:** Customers whose complaints wait in the wrong queue experience delayed resolution, specialist desks waste time on misrouted cases, and—when an LLM router is used—customers whose complaints contain manipulative text or instructions face routing or workflow manipulation risks.

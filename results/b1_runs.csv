@@ -1,3 +1,5 @@
-run_name,single_change,calls_in_run,total_calls_after,accuracy,macro_f1,misroutes_per_1000
-c3_baseline_llm,Baseline C3 prompt,40,49,0.7,0.6941,300.0
-b1_run1_desk_boundaries_and_tiebreaks,Add 8-desk definitions + payment-app & specific-product tie-break rules,12,61,0.95,0.9495,50.0
+run_name,change,accuracy,macro_f1
+B1_baseline,"Baseline (unigrams, C=1.0, unweighted)",0.8635,0.7281
+B1_balanced,class_weight='balanced',0.832,0.7367
+B1_bigrams,"ngram_range=(1, 2)",0.8655,0.7243
+B1_C_10,C=10.0,0.8598,0.7482
