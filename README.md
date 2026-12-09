@@ -1,29 +1,18 @@
 # Halden Credit: Complaint Desk Triage
 
-## Setup
-```
-python3 -m venv .venv && source .venv/bin/activate   # Python 3.x: TODO write your version
-pip install -r requirements.txt
-cp .env.example .env     # add your own keys (Gemini/Groq/OpenRouter); never commit .env
-```
-## Run
-```
-python src/make_eval40.py data/eval_pool.csv <YOUR_LEARNER_ID> results/eval40.csv
-jupyter nbconvert --to notebook --execute halden_triage.ipynb    # or open it and Run All
-mlflow ui --backend-store-uri ./mlruns                            # view runs
-```
-## Layout
-- `src/config.py` provider/model/seed/limits (single edit point) · `src/llm_utils.py` LLM wrapper + call counter
-- `halden_triage.ipynb` all work · `results/` tables, eval40, call_count.json · `gate/` LLM task gate · `memo.md`
+Customer complaint triage benchmark comparing a classical **TF-IDF + Logistic Regression (`TF-IDF+LR`)** baseline against an LLM router (`gemini-flash-lite-latest`) across Halden Credit's eight desks (`Credit reporting`, `Debt collection`, `Cards`, `Bank and transfers`, `Mortgage`, `Student loan`, `Vehicle loan`, `Other lending`).
 
-## Call budget
-Tier TODO: used N of M calls (see `results/call_count.json`). Provider limits noted: TODO.
+## Repository Structure
 
-## Windows quick start (PowerShell, from this folder)
-```
-powershell -ExecutionPolicy Bypass -File .\setup_windows.ps1
-.\.venv\Scripts\python.exe src\make_eval40.py data\eval_pool.csv <YOUR_LEARNER_ID> results\eval40.csv
-.\.venv\Scripts\python.exe -m jupyter notebook halden_triage.ipynb
-.\.venv\Scripts\python.exe -m mlflow ui --backend-store-uri ./mlruns
-.\.venv\Scripts\python.exe src\make_report.py --name "<you>" --learner-id "<id>" --repo-url <url>
-```
+* `halden_triage.ipynb`: End-to-end Tier C notebook covering dataset audit, classical baseline training/evaluation, 40-complaint LLM benchmark, error analysis, and experiment tracking.
+* `src/`: Helper modules including `llm_utils.py` (call logging and budget guard).
+* `results/`: Saved benchmark outputs (`audit.csv`, `cm_c2.csv`, `eval40.csv`, `llm_eval40_answers.csv`, `comparison.csv`, `call_count.json`).
+* `gate/gate.md`: Task C5 prompt critique and single-case verification for complaint `7553293`.
+* `memo.md`: Short engineering/operational memo summarizing findings and recommendations.
+* `mlruns/`: MLflow tracking artifacts (`halden-triage` experiment).
+
+## Setup & Usage
+
+1. Create and activate the virtual environment (`.venv`) and install dependencies from `requirements.txt` / `pyproject.toml`.
+2. Add your API key in a local `.env` file (never commit `.env`).
+3. Run cells sequentially in `halden_triage.ipynb` using the `.venv` kernel.
