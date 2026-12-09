@@ -16,6 +16,28 @@ def _bump(provider, model, ok):
     COUNT_FILE.parent.mkdir(exist_ok=True); COUNT_FILE.write_text(json.dumps(d, indent=1))
     if d["total"] > CALL_BUDGET: print(f"WARNING: {d['total']} calls used, budget {CALL_BUDGET}")
 
+import re
+from urllib.parse import urlparse, urlunparse
+
+def _redact_url_key(url: str) -> str:
+    if not url:
+        return url
+    parsed = urlparse(url)
+    if not parsed.query:
+        return url
+    clean_query = re.sub(r"([?&]|^)(key=)[^&]+", r"\1\2REDACTED", parsed.query)
+    return urlunparse(parsed._replace(query=clean_query))
+
+def _raise_clean_http_error(resp: requests.Response) -> None:
+    try:
+        resp.raise_for_status()
+    except requests.HTTPError as exc:
+        clean_url = _redact_url_key(resp.url or "")
+        msg = re.sub(r"([?&]key=)[^&\s\"']+", r"\1REDACTED", str(exc))
+        if resp.url and clean_url != resp.url:
+            msg = msg.replace(resp.url, clean_url)
+        raise requests.HTTPError(msg, response=resp) from None
+
 def llm_call(prompt, system=None, provider=None, temperature=0.0, max_tokens=300, pause=2.0):
     """Returns the model's text. Raises on HTTP error (that call is still counted). No auto-retry:
     retry by hand so you see and count each one."""
@@ -30,7 +52,7 @@ def llm_call(prompt, system=None, provider=None, temperature=0.0, max_tokens=300
             body = {"contents": [{"parts": [{"text": prompt}]}],
                     "generationConfig": {"temperature": temperature, "maxOutputTokens": max_tokens}}
             if system: body["systemInstruction"] = {"parts": [{"text": system}]}
-            r = requests.post(url, params={"key": key}, json=body, timeout=60); r.raise_for_status()
+            r = requests.post(url, headers={"x-goog-api-key": key}, json=body, timeout=60); _raise_clean_http_error(r)
             out = r.json()["candidates"][0]["content"]["parts"][0]["text"]
         else:
             base, env = {"groq": ("https://api.groq.com/openai/v1", "GROQ_API_KEY"),
