@@ -1,7 +1,7 @@
 """ONE place to change provider/model. Free-tier model names change: check each provider's current list."""
 PROVIDER = "gemini"                 # "gemini" | "groq" | "openrouter"
 MODELS = {
-    "gemini": "gemini-2.5-flash-lite",     # TODO: confirm against AI Studio's current free tier
+    "gemini": "gemini-flash-lite-latest",     # TODO: confirm against AI Studio's current free tier
     "groq": "TODO-groq-model-id",          # TODO: copy a model id from the Groq console
     "openrouter": "TODO-model-id:free",    # TODO: must end in :free
 }

@@ -1,0 +1,15 @@
+artifact_uri: file:C:/Users/D/Documents/Certifications/IIT - Roorkee/Assignments/Mini
+  Project 2/halden-triage-v2/halden-triage/mlruns/375689885027979364/9d40dcc2e5d64d11857d16b901690c22/artifacts
+end_time: 1796753030330
+entry_point_name: ''
+experiment_id: '375689885027979364'
+lifecycle_stage: active
+run_id: 9d40dcc2e5d64d11857d16b901690c22
+run_name: C4_comparison_eval40
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796753030297
+status: 3
+tags: []
+user_id: D

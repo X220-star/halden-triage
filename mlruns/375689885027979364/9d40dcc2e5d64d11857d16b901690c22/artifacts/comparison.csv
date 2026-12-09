@@ -1,0 +1,3 @@
+Router,Accuracy,Macro-F1,"Misroutes per 1,000"
+Classical (TF-IDF+LR),0.6,0.579,400.0
+LLM (gemini-flash-lite-latest),0.7,0.694,300.0
