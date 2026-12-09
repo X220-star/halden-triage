@@ -7,8 +7,8 @@ MODELS = {
 }
 # TODO Day 1: write the daily request number shown on each provider's limits screen
 DAILY_LIMITS = {"gemini": 250, "groq": None, "openrouter": 50}
-CALL_BUDGET = 42          # Tier C ~42 (cap 50), Tier B ~82 (cap 100), Tier A ~140 (cap 150)
-HARD_CAP = 50
+CALL_BUDGET = 82          # Tier C ~42 (cap 50), Tier B ~82 (cap 100), Tier A ~140 (cap 150)
+HARD_CAP = 100
 SEED = 42                 # your fixed seed for splits
 LEARNER_ID = "donaldferns04@gmail.com"
 DESKS = ["Credit reporting", "Debt collection", "Cards", "Bank and transfers",
