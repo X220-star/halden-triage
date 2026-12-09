@@ -1,0 +1,9 @@
+desk,total_rows,train_rows,test_rows,unique_prefix_groups,c3_misrouted_from_desk,c3_misrouted_to_desk,group_overlap_train_test
+Credit reporting,12086,9765,2321,7993,0,7,0
+Debt collection,2189,1767,422,2053,3,1,0
+Cards,1800,1447,353,1779,2,1,0
+Bank and transfers,1972,1557,415,1961,2,0,0
+Mortgage,664,540,124,663,0,0,0
+Student loan,617,492,125,617,0,1,0
+Vehicle loan,377,310,67,375,1,0,0
+Other lending,295,243,52,295,4,2,0
