@@ -1,3 +1,4 @@
 Router,Accuracy,Macro-F1,"Misroutes per 1,000"
-Classical (TF-IDF+LR),0.6,0.579,400.0
+Classical C2 baseline (TF-IDF+LR),0.625,0.64,375.0
+Classical B1 winner (C=10),0.7,0.704,300.0
 LLM (gemini-flash-lite-latest),0.7,0.694,300.0

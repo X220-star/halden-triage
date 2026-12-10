@@ -17,3 +17,8 @@ DESKS = ["Credit reporting", "Debt collection", "Cards", "Bank and transfers",
 # --- Windows source folder (only used by setup_windows.ps1 to copy the data in) ---
 PACK_DIR = r"C:\Users\D\Documents\Certifications\IIT - Roorkee\Classes\M6 Prototyping, Deployment & consulting\halden_data_pack"
 # The notebook reads from ./data inside the repo, so a grader can run it from a clean clone.
+PHASE_CAPS = {"C": 50, "B": 100, "A": 150}
+ACTIVE_TIER = "B"
+APPROVED_EXTRA = 0     # raise only after your TA approves extra calls
+HARD_CAP = PHASE_CAPS[ACTIVE_TIER] + APPROVED_EXTRA
+CALL_BUDGET = 82
