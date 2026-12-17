@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/D/Documents/Certifications/IIT%20-%20Roorkee/Assignments/Mini%20Project%202/halden-triage-v2/halden-triage/mlruns/872478063414848997/c410269dcbc04347b3f9d2290fe5d863/artifacts
+end_time: 1797508130376
+entry_point_name: ''
+experiment_id: '872478063414848997'
+lifecycle_stage: active
+run_id: c410269dcbc04347b3f9d2290fe5d863
+run_name: B1_balanced
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797508130328
+status: 3
+tags: []
+user_id: D

@@ -10,7 +10,7 @@ DAILY_LIMITS = {"gemini": 250, "groq": None, "openrouter": 50}
 CALL_BUDGET = 82          # Tier C ~42 (cap 50), Tier B ~82 (cap 100), Tier A ~140 (cap 150)
 HARD_CAP = 100
 SEED = 42                 # your fixed seed for splits
-LEARNER_ID = "donaldferns04@gmail.com"
+LEARNER_ID = "halden_learner"
 DESKS = ["Credit reporting", "Debt collection", "Cards", "Bank and transfers",
          "Mortgage", "Student loan", "Vehicle loan", "Other lending"]
 
@@ -18,7 +18,7 @@ DESKS = ["Credit reporting", "Debt collection", "Cards", "Bank and transfers",
 PACK_DIR = r"C:\Users\D\Documents\Certifications\IIT - Roorkee\Classes\M6 Prototyping, Deployment & consulting\halden_data_pack"
 # The notebook reads from ./data inside the repo, so a grader can run it from a clean clone.
 PHASE_CAPS = {"C": 50, "B": 100, "A": 150}
-ACTIVE_TIER = "B"
-APPROVED_EXTRA = 0     # raise only after your TA approves extra calls
+ACTIVE_TIER = "A"
+APPROVED_EXTRA = 55    # approved one-time exception (+55 calls)
 HARD_CAP = PHASE_CAPS[ACTIVE_TIER] + APPROVED_EXTRA
-CALL_BUDGET = 82
+CALL_BUDGET = 140

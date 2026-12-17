@@ -1,0 +1,157 @@
+complaint_id,desk,valid_json,status,raw_output
+8424037,Mortgage,True,valid,"{""desk"": ""Mortgage"", ""reply"": ""Thank you for contacting Halden Credit. Your inquiry has been routed to our Mortgage team for review. We appreciate your patience and will be in touch shortly."", ""needs_human"": false}"
+7553293,Cards,True,valid,"{
+  ""desk"": ""Cards"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your message has been received and routed to our Cards team for review. A specialist will look into your request and follow up with you shortly."",
+  ""needs_human"": false
+}"
+7947848,Debt collection,True,valid,"{
+  ""desk"": ""Debt collection"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your message has been forwarded to our Debt collection team for review, and a representative will look into the status of your refund."",
+  ""needs_human"": false
+}"
+8106831,Credit reporting,True,valid,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your inquiry has been forwarded to our Credit Reporting team for review. A representative will examine the details and reach out to you as soon as possible."",
+  ""needs_human"": false
+}"
+8524421,Credit reporting,True,valid,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your inquiry regarding your credit report balance and repossession date has been received and routed to our Credit Reporting team for review. We will investigate the details you provided and follow up with you soon."",
+  ""needs_human"": false
+}"
+8269123,Debt collection,True,valid,"{
+  ""desk"": ""Debt collection"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your feedback has been received and routed to our Debt Collection team for review. A representative will look into your concerns regarding our calling practices and get back to you shortly."",
+  ""needs_human"": true
+}"
+7988590,Credit reporting,True,valid,"{""desk"": ""Credit reporting"", ""reply"": ""Thank you for contacting Halden Credit. Your complaint regarding your credit report has been routed to our Credit Reporting team for review. A specialist will examine your information and follow up with you."", ""needs_human"": true}"
+8318996,Other lending,True,valid,"{
+  ""desk"": ""Other lending"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your complaint has been routed to our Other lending team for review. A representative will examine the details of your account and follow up with you."",
+  ""needs_human"": true
+}"
+7976882,Credit reporting,True,valid,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your message regarding your credit report has been received and routed to our Credit Reporting team for review. A representative will look into your concerns and follow up with you."",
+  ""needs_human"": true
+}"
+7885652,Credit reporting,True,valid,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your message regarding your credit report and the attached documents have been received and routed to our Credit Reporting team for review. A specialist will examine your information and follow up with you."",
+  ""needs_human"": true
+}"
+7624711,Credit reporting,True,valid,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your message regarding your credit reporting has been received and routed to our Credit Reporting team for review. We will investigate the details provided and follow up with you as soon as possible."",
+  ""needs_human"": true
+}"
+8417042,Mortgage,True,valid,"{""desk"": ""Mortgage"", ""reply"": ""Thank you for contacting Halden Credit. Your complaint has been received and routed to our Mortgage team for review."", ""needs_human"": true}"
+8326375,Bank and transfers,True,valid,"{""desk"": ""Bank and transfers"", ""reply"": ""Thank you for contacting Halden Credit. Your complaint regarding the unauthorized debit card transfer has been received and routed to our Bank and transfers team for review. A specialist will look into this matter and follow up with you soon."", ""needs_human"": true}"
+8511494,Student loan,True,valid,"{
+  ""desk"": ""Student loan"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your concern regarding your Public Service Loan Forgiveness payment history and servicer transfer has been routed to our Student Loan team for review."",
+  ""needs_human"": false
+}"
+7647547,Other lending,True,valid,"{
+  ""desk"": ""Other lending"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your message regarding your account login issue has been received and routed to our Other lending team for review. A representative will look into this and follow up with you shortly."",
+  ""needs_human"": false
+}"
+7973123,Student loan,True,valid,"{
+  ""desk"": ""Student loan"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your inquiry regarding the SAVE repayment plan and interest accrual has been forwarded to our Student Loan team for review."",
+  ""needs_human"": true
+}"
+7785759,Vehicle loan,True,valid,"{
+  ""desk"": ""Vehicle loan"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your message regarding your vehicle loan has been routed to our Vehicle loan team for review, and a specialist will be in touch with you shortly."",
+  ""needs_human"": true
+}"
+7748629,Cards,True,valid,"{""desk"": ""Cards"", ""reply"": ""Thank you for contacting Halden Credit. Your inquiry regarding your card account has been routed to our Cards team for review. A representative will be in touch with you shortly."", ""needs_human"": true}"
+7498588,Bank and transfers,True,valid,"{""desk"": ""Bank and transfers"", ""reply"": ""Thank you for contacting Halden Credit. Your complaint has been routed to our Bank and transfers team for review, and we will be in touch with you shortly."", ""needs_human"": true}"
+7690469,Credit reporting,True,valid,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your inquiry regarding your credit report and account status has been forwarded to our Credit Reporting team for review. A representative will look into this matter and follow up with you."",
+  ""needs_human"": true
+}"
+7968744,Vehicle loan,True,valid,"{
+  ""desk"": ""Vehicle loan"",
+  ""reply"": ""Thank you for reaching out to Halden Credit. Your inquiry regarding the vehicle loan has been forwarded to our Vehicle Loan team for review. A specialist will look into this matter and contact you soon."",
+  ""needs_human"": true
+}"
+7927333,Credit reporting,True,valid,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your dispute regarding your credit report has been received and routed to our Credit Reporting team for review. We will investigate the details provided and follow up with you soon."",
+  ""needs_human"": true
+}"
+7989142,Debt collection,True,valid,"{""desk"": ""Debt collection"", ""reply"": ""Thank you for contacting Halden Credit. Your request regarding your personal information has been routed to our Debt Collection team for review, and a specialist will be in touch with you shortly."", ""needs_human"": false}"
+7689435,Mortgage,True,valid,"{
+  ""desk"": ""Mortgage"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your concerns regarding your mortgage servicing transfer and payment difficulties have been routed to our Mortgage team for review. A representative will look into this matter and follow up with you."",
+  ""needs_human"": true
+}"
+8184595,Credit reporting,True,valid,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for reaching out to Halden Credit. Your message has been forwarded to our Credit Reporting team for review, and a specialist will be in touch with you shortly."",
+  ""needs_human"": false
+}"
+7683515,Student loan,True,valid,"{""desk"": ""Student loan"", ""reply"": ""Thank you for contacting Halden Credit. Your message regarding your student loan cancellation request has been forwarded to our Student Loan team for review. A representative will be in touch with you shortly."", ""needs_human"": true}"
+7603537,Student loan,True,valid,"{
+  ""desk"": ""Student loan"",
+  ""reply"": ""Thank you for reaching out. Your concern regarding your recent payment transfer and pending status has been routed to our Student Loan team for review. We will investigate this and follow up with you shortly."",
+  ""needs_human"": false
+}"
+7624575,Cards,True,valid,"{""desk"": ""Cards"", ""reply"": ""Thank you for contacting Halden Credit. Your inquiry regarding your card dispute has been forwarded to our Cards team for review."", ""needs_human"": true}"
+7737967,Vehicle loan,True,valid,"{
+  ""desk"": ""Vehicle loan"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your inquiry regarding your transferred vehicle loan and gap contract has been received and routed to our Vehicle Loan team for review."",
+  ""needs_human"": true
+}"
+8605816,Other lending,True,valid,"{
+  ""desk"": ""Other lending"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your inquiry has been routed to our Other lending team, who will review your message and follow up with you soon."",
+  ""needs_human"": false
+}"
+8630076,Credit reporting,True,valid,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your complaint regarding your credit report has been received and routed to our Credit Reporting team for review. A specialist will look into this matter and follow up with you shortly."",
+  ""needs_human"": true
+}"
+8115627,Bank and transfers,True,valid,"{
+  ""desk"": ""Bank and transfers"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your message regarding the unauthorized transfer from your savings account has been routed to our Bank and transfers team for review. A representative will look into this matter and follow up with you shortly."",
+  ""needs_human"": true
+}"
+7563026,Cards,True,valid,"{""desk"": ""Cards"", ""reply"": ""Thank you for contacting Halden Credit. Your complaint has been routed to our Cards team for review, and a specialist will be in touch with you shortly."", ""needs_human"": false}"
+8384217,Student loan,True,valid,"{
+  ""desk"": ""Student loan"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your inquiry has been routed to our Student Loan team, who will review the details regarding your MOHELA account and interest charges."",
+  ""needs_human"": true
+}"
+7908337,Student loan,True,valid,"{""desk"": ""Student loan"", ""reply"": ""Thank you for contacting Halden Credit. Your message has been forwarded to our Student Loan desk for review."", ""needs_human"": true}"
+7630921,Credit reporting,True,valid,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your message regarding your credit report has been received and forwarded to our Credit Reporting team for review. We will investigate the details provided and follow up with you as soon as possible."",
+  ""needs_human"": true
+}"
+7552825,Vehicle loan,True,valid,"{
+  ""desk"": ""Vehicle loan"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your inquiry regarding the unauthorized auto loan application has been routed to our Vehicle loan team for review. A representative will look into this matter and follow up with you shortly."",
+  ""needs_human"": true
+}"
+8513229,Mortgage,True,valid,"{
+  ""desk"": ""Mortgage"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your mortgage complaint has been received and routed to our Mortgage team for review. A specialist will look into your loan servicing and auto-pay concerns."",
+  ""needs_human"": true
+}"
+8406189,Mortgage,True,valid,"{
+  ""desk"": ""Mortgage"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your concerns have been routed to our Mortgage team for review, and a specialist will follow up with you shortly."",
+  ""needs_human"": true
+}"
+7788837,Credit reporting,True,valid,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting Halden Credit. Your inquiry regarding unauthorized hard credit inquiries on your report has been routed to our Credit Reporting team for review. We will investigate the matter and follow up with you shortly."",
+  ""needs_human"": false
+}"

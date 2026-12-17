@@ -16,3 +16,8 @@ Customer complaint triage benchmark comparing a classical **TF-IDF + Logistic Re
 1. Create and activate the virtual environment (`.venv`) and install dependencies from `requirements.txt` / `pyproject.toml`.
 2. Add your API key in a local `.env` file (never commit `.env`).
 3. Run cells sequentially in `halden_triage.ipynb` using the `.venv` kernel.
+## Call Log & Approved Exception Note
+
+- **Prior Issues & Fixes:** Earlier runs experienced an uncached loop and **11 failed calls** (`ok: false` in `results/call_count.json`, out of 150 total logged calls). Output caching (`results/llm_cache.jsonl`) and request/error handling have been fixed.
+- **Approved Exception:** Approved a one-time exception of up to **55 additional calls** (`APPROVED_EXTRA = 55` in `src/config.py`, raising Tier B cap to 155 and Tier A cap to 205) to complete remaining Tier B and Tier A steps.
+- **Caching & Provider Limits:** All remaining LLM calls use caching (`llm_call_cached`) to stay within the extended cap. If a provider hits its daily rate limit, switch to a configured second provider (such as Groq or Google AI Studio) rather than creating a new account.

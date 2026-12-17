@@ -1,5 +1,5 @@
 {
- "total": 150,
+ "total": 203,
  "log": [
   {
    "t": "21:57:09",
@@ -900,6 +900,377 @@
    "provider": "gemini",
    "model": "gemini-flash-lite-latest",
    "ok": true
+  },
+  {
+   "t": "16:41:34",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": false,
+   "phase": "A"
+  },
+  {
+   "t": "16:41:36",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": false,
+   "phase": "A"
+  },
+  {
+   "t": "16:41:38",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": false,
+   "phase": "A"
+  },
+  {
+   "t": "16:41:40",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": false,
+   "phase": "A"
+  },
+  {
+   "t": "16:41:42",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": false,
+   "phase": "A"
+  },
+  {
+   "t": "16:41:44",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": false,
+   "phase": "A"
+  },
+  {
+   "t": "16:43:51",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "16:43:54",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "16:43:57",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "16:44:01",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "16:44:04",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "16:44:07",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "16:56:36",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:44:14",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:44:18",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:44:22",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:44:25",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:44:30",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:44:35",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:44:38",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:44:41",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:44:45",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:44:49",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:44:53",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:44:59",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:45:04",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:45:10",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:45:16",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:45:20",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:45:25",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:45:31",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:45:37",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:45:44",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:45:52",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:45:56",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:45:59",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:46:06",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:46:10",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:46:17",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:46:20",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:46:23",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:46:27",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:46:33",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:46:36",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:46:42",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:46:49",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:46:55",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:46:59",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:47:05",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:47:08",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:47:15",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:47:20",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
+  },
+  {
+   "t": "17:47:24",
+   "provider": "gemini",
+   "model": "gemini-flash-lite-latest",
+   "ok": true,
+   "phase": "A"
   }
  ]
 }

@@ -1,0 +1,15 @@
+artifact_uri: file:C:/Users/D/Documents/Certifications/IIT - Roorkee/Assignments/Mini
+  Project 2/halden-triage-v2/halden-triage/mlruns/375689885027979364/2df1cd4386244a58a75327cac5888ed3/artifacts
+end_time: 1797507722107
+entry_point_name: ''
+experiment_id: '375689885027979364'
+lifecycle_stage: active
+run_id: 2df1cd4386244a58a75327cac5888ed3
+run_name: A3_drift_check
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797507721112
+status: 3
+tags: []
+user_id: D

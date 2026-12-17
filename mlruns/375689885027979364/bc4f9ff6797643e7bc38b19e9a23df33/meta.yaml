@@ -1,0 +1,15 @@
+artifact_uri: file:C:/Users/D/Documents/Certifications/IIT - Roorkee/Assignments/Mini
+  Project 2/halden-triage-v2/halden-triage/mlruns/375689885027979364/bc4f9ff6797643e7bc38b19e9a23df33/artifacts
+end_time: 1797507714913
+entry_point_name: ''
+experiment_id: '375689885027979364'
+lifecycle_stage: active
+run_id: bc4f9ff6797643e7bc38b19e9a23df33
+run_name: A2_attacks_after
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797507714882
+status: 3
+tags: []
+user_id: D

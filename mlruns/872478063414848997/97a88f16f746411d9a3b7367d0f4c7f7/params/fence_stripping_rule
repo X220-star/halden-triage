@@ -1,0 +1,1 @@
+strip leading ```json/``` and trailing ``` after .strip() before json.loads

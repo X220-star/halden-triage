@@ -1,9 +1,5 @@
-
-# .gitignore
 .env
 .venv/
 __pycache__/
 .ipynb_checkpoints/
-.env
-__pycache__/
-.ipynb_checkpoints/
+_backup/
